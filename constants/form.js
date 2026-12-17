@@ -1,6 +1,6 @@
 export const quoteFormContent = {
 	eyebrow: "Let's get started",
-	title: "Request Free Quote",
+	title: "Get Free Quote",
 	description: "Tell us a little about your project and we'll be in touch.",
 	labels: {
 		name: "Name",

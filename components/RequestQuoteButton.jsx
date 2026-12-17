@@ -5,13 +5,15 @@ const RequestQuoteButton = () => {
 	const router = useRouter();
 
 	return (
-		<button
-			type="button"
-			onClick={() => router.push("/contact-us")}
-			className="button-primary w-full sm:w-auto"
-		>
-			Request Free Quote
-		</button>
+		<div className="hidden lg:block">
+			<button
+				type="button"
+				onClick={() => router.push("/contact-us")}
+				className="button-primary"
+			>
+				Get Free Quote
+			</button>
+		</div>
 	);
 };
 
