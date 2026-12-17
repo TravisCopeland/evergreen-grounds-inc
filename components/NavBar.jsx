@@ -3,6 +3,7 @@ import { useState } from "react";
 import { usePathname } from "next/navigation";
 import Image from "next/image";
 import Link from "next/link";
+import { track } from "@vercel/analytics";
 import logo from "@/assets/images/logo-standard-white.png";
 import ThemeToggle from "./ThemeToggle";
 import {
@@ -96,6 +97,19 @@ const NavBar = () => {
 										{label}
 									</Link>
 								))}
+								{pathname !== "/contact-us" && (
+									<Link
+										href="/contact-us"
+										onClick={() =>
+											track("quote_cta_clicked", {
+												location: "desktop_nav",
+											})
+										}
+										className="ml-2 hidden items-center justify-center rounded-full bg-brand px-4 py-2.5 text-sm font-semibold text-brand-foreground transition-colors hover:bg-brand-hover focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-light lg:inline-flex"
+									>
+										Get Free Quote
+									</Link>
+								)}
 							</div>
 						</div>
 					</div>

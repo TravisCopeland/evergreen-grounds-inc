@@ -1,5 +1,6 @@
 import NavBar from "@/components/NavBar";
 import Footer from "@/components/Footer";
+import MobileContactBar from "@/components/MobileContactBar";
 import { ToastContainer } from "react-toastify";
 import { Analytics } from "@vercel/analytics/next";
 import "@/assets/styles/globals.css";
@@ -57,6 +58,7 @@ const RootLayout = ({ children }) => {
 				<NavBar />
 				<main>{children}</main>
 				<Footer />
+				<MobileContactBar />
 				<ToastContainer />
 				<Analytics />
 			</body>
